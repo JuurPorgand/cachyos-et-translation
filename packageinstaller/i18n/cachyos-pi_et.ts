@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
 <TS version="2.1" language="et" sourcelanguage="en">
     <context>
         <name>AppCard</name>
@@ -507,7 +506,7 @@
         <message>
             <location filename="../src/aurclient.cpp" line="329" />
             <source>Could not reach the AUR: %1</source>
-            <translation>AUR-iga ei õnnestunud ühendust saada: %1</translation>
+            <translation>AUR-iga [Arch User Repository] ei õnnestunud ühendust saada: %1</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="466" />
@@ -527,23 +526,23 @@
         <message>
             <location filename="../src/aurclient.cpp" line="592" />
             <source>The AUR could not be asked about dependencies, so nothing can be built right now.</source>
-            <translation>AUR-ilt ei õnnestunud sõltuvuste kohta küsida, seega ei saa praegu midagi ehitada.</translation>
+            <translation>AUR-ilt [Arch User Repository] ei õnnestunud sõltuvuste kohta küsida, seega ei saa praegu midagi ehitada.</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="640" />
             <source>These packages need more than %1 other AUR packages, which is too many to review here.</source>
-            <translation>Need paketid vajavad rohkem kui %1 muud AUR-i paketti, mida on siin ülevaatamiseks liiga palju.</translation>
+            <translation>Need paketid vajavad rohkem kui %1 muud AUR-i [Arch User Repository] paketti, mida on siin ülevaatamiseks liiga palju.</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="672" />
             <source>%1 is not a package in the AUR.</source>
-            <translation>%1 ei ole AUR-i pakett.</translation>
+            <translation>%1 ei ole AUR-i [Arch User Repository] pakett.</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="673" />
             <location filename="../src/aurclient.cpp" line="697" />
             <source>%1 needs %2, which is neither in the repositories nor a package in the AUR.</source>
-            <translation>%1 vajab paketti %2, mida pole ei tarkvarahoidlates ega AUR-i pakettide seas.</translation>
+            <translation>%1 vajab paketti %2, mida pole ei tarkvarahoidlates ega AUR-i [Arch User Repository] pakettide seas.</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="690" />
@@ -558,7 +557,7 @@
         <message>
             <location filename="../src/aurclient.cpp" line="709" />
             <source>%1 needs the AUR package %2, which was not reviewed and accepted.</source>
-            <translation>%1 vajab AUR-i paketti %2, mida pole üle vaadatud ja heaks kiidetud.</translation>
+            <translation>%1 vajab AUR-i [Arch User Repository] paketti %2, mida pole üle vaadatud ja heaks kiidetud.</translation>
         </message>
         <message>
             <location filename="../src/aurclient.cpp" line="716" />
@@ -596,7 +595,7 @@
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="165" />
             <source>AUR page</source>
-            <translation>AUR-i leht</translation>
+            <translation>AUR-i [Arch User Repository] leht</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="166" />
@@ -634,17 +633,17 @@
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="189" />
             <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
-            <translation>%1 vajab seda paketti. Ka see ehitatakse AUR-ist, seega vaadatakse see üle nagu teisedki.</translation>
+            <translation>%1 vajab seda paketti. Ka see ehitatakse AUR-ist [Arch User Repository], seega vaadatakse see üle nagu teisedki.</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="190" />
             <source>Checking which other AUR packages are needed…</source>
-            <translation>Kontrollitakse, milliseid teisi AUR-i pakette on vaja…</translation>
+            <translation>Kontrollitakse, milliseid teisi AUR-i [Arch User Repository] pakette on vaja…</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="192" />
             <source>Other AUR packages are needed and are built first: %1. You will review each of them before anything is built.</source>
-            <translation>Vaja on teisi AUR-i pakette, mis ehitatakse esimesena: %1. Vaatate igaühe neist üle, enne kui midagi ehitatakse.</translation>
+            <translation>Vaja on teisi AUR-i [Arch User Repository] pakette, mis ehitatakse esimesena: %1. Vaatate igaühe neist üle, enne kui midagi ehitatakse.</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="204" />
@@ -654,12 +653,12 @@
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="210" />
             <source>Install “paru” to build AUR packages.</source>
-            <translation>AUR-i pakettide ehitamiseks paigaldage “paru”.</translation>
+            <translation>AUR-i [Arch User Repository] pakettide ehitamiseks paigaldage “paru”.</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="211" />
             <source>This package is flagged as out of date by AUR users.</source>
-            <translation>AUR-i kasutajad on selle paketi aegunuks märkinud.</translation>
+            <translation>AUR-i [Arch User Repository] kasutajad on selle paketi aegunuks märkinud.</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="215" />
@@ -719,7 +718,7 @@
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="395" />
             <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
-            <translation>PKGBUILD-i laadimine ebaõnnestus, seega ei saa seda paketti siit paigaldada.</translation>
+            <translation>PKGBUILD-i [paketi ehitusskript] laadimine ebaõnnestus, seega ei saa seda paketti siit paigaldada.</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="411" />
@@ -734,12 +733,12 @@
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="422" />
             <source>I have read the PKGBUILD and the files above, and trust them</source>
-            <translation>Olen PKGBUILD-i ja ülaltoodud failid läbi lugenud ning usaldan neid</translation>
+            <translation>Olen PKGBUILD-i [paketi ehitusskript] ja ülaltoodud failid läbi lugenud ning usaldan neid</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="423" />
             <source>I have read the PKGBUILD and trust it</source>
-            <translation>Olen PKGBUILD-i läbi lugenud ja usaldan seda</translation>
+            <translation>Olen PKGBUILD-i [paketi ehitusskript] läbi lugenud ja usaldan seda</translation>
         </message>
         <message>
             <location filename="../qml/AurDetailsPage.qml" line="466" />
@@ -809,7 +808,7 @@
         <message>
             <location filename="../qml/AurPage.qml" line="30" />
             <source>The AUR is turned off</source>
-            <translation>AUR on välja lülitatud</translation>
+            <translation>AUR [Arch User Repository] on välja lülitatud</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="31" />
@@ -824,7 +823,7 @@
         <message>
             <location filename="../qml/AurPage.qml" line="39" />
             <source>AUR</source>
-            <translation>AUR</translation>
+            <translation>AUR [Arch User Repository]</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="40" />
@@ -839,12 +838,12 @@
         <message>
             <location filename="../qml/AurPage.qml" line="48" />
             <source>Each update is built from a new PKGBUILD. Open a package to review it, or review all of them one after the other and build them together.</source>
-            <translation>Iga uuendus ehitatakse uuest PKGBUILD-ist. Avage pakett selle ülevaatamiseks või vaadake need kõik üksteise järel üle ja ehitage need koos.</translation>
+            <translation>Iga uuendus ehitatakse uuest PKGBUILD-ist [paketi ehitusskript]. Avage pakett selle ülevaatamiseks või vaadake need kõik üksteise järel üle ja ehitage need koos.</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="49" />
             <source>Each update is built from a new PKGBUILD. Open a package to review it before updating.</source>
-            <translation>Iga uuendus ehitatakse uuest PKGBUILD-ist. Avage pakett ja vaadake see enne uuendamist üle.</translation>
+            <translation>Iga uuendus ehitatakse uuest PKGBUILD-ist [paketi ehitusskript]. Avage pakett ja vaadake see enne uuendamist üle.</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="71" />
@@ -887,17 +886,17 @@
         <message>
             <location filename="../qml/AurPage.qml" line="91" />
             <source>Looking up your AUR packages…</source>
-            <translation>Otsitakse teie AUR-i pakette…</translation>
+            <translation>Otsitakse teie AUR-i [Arch User Repository] pakette…</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="94" />
             <source>Type in the search field to find AUR packages.</source>
-            <translation>AUR-i pakettide leidmiseks sisestage otsinguväljale tekst.</translation>
+            <translation>AUR-i [Arch User Repository] pakettide leidmiseks sisestage otsinguväljale tekst.</translation>
         </message>
         <message>
             <location filename="../qml/AurPage.qml" line="95" />
             <source>No AUR packages match “%1”.</source>
-            <translation>Ükski AUR-i pakett ei vasta otsingule “%1”.</translation>
+            <translation>Ükski AUR-i [Arch User Repository] pakett ei vasta otsingule “%1”.</translation>
         </message>
     </context>
     <context>
@@ -1016,7 +1015,7 @@
         <message>
             <location filename="../qml/BrowsePage.qml" line="129" />
             <source>Try the AUR tab for community packages.</source>
-            <translation>Proovige kogukonnapakettide jaoks AUR-i vahekaarti.</translation>
+            <translation>Proovige kogukonnapakettide jaoks AUR-i [Arch User Repository] vahekaarti.</translation>
         </message>
     </context>
     <context>
@@ -1298,7 +1297,7 @@
         <message>
             <location filename="../qml/HomePage.qml" line="58" />
             <source>Optimised packages from the CachyOS and Arch repositories, plus the AUR when you want it.</source>
-            <translation>Optimeeritud paketid CachyOS-i ja Archi hoidlatest ning soovi korral ka AUR-ist.</translation>
+            <translation>Optimeeritud paketid CachyOS-i ja Archi hoidlatest ning soovi korral ka AUR-ist [Arch User Repository].</translation>
         </message>
         <message>
             <location filename="../qml/HomePage.qml" line="69" />
@@ -1526,17 +1525,17 @@
         <message>
             <location filename="../qml/SettingsPage.qml" line="137" />
             <source>Arch User Repository (AUR)</source>
-            <translation>Arch User Repository (AUR)</translation>
+            <translation>AUR [Arch User Repository]</translation>
         </message>
         <message>
             <location filename="../qml/SettingsPage.qml" line="138" />
             <source>Build recipes written by the community. They are not reviewed by CachyOS, are built on your machine and can run any code while doing so, so read the PKGBUILD before installing.</source>
-            <translation>Kogukonna kirjutatud ehitusretseptid. CachyOS neid üle ei vaata, need ehitatakse sinu arvutis ja võivad ehitamise ajal käivitada mis tahes koodi, seega loe PKGBUILD enne paigaldamist läbi.</translation>
+            <translation>Kogukonna kirjutatud ehitusretseptid. CachyOS neid üle ei vaata, need ehitatakse sinu arvutis ja võivad ehitamise ajal käivitada mis tahes koodi, seega loe PKGBUILD [paketi ehitusskript] enne paigaldamist läbi.</translation>
         </message>
         <message>
             <location filename="../qml/SettingsPage.qml" line="139" />
             <source>Building AUR packages needs “paru”, which is not installed. You can still search and review packages.</source>
-            <translation>AUR-i pakettide ehitamiseks on vaja programmi „paru“, mida pole paigaldatud. Pakette saad siiski otsida ja üle vaadata.</translation>
+            <translation>AUR-i [Arch User Repository] pakettide ehitamiseks on vaja programmi „paru“, mida pole paigaldatud. Pakette saad siiski otsida ja üle vaadata.</translation>
         </message>
         <message>
             <location filename="../qml/SettingsPage.qml" line="146" />
@@ -1663,14 +1662,14 @@
             <location filename="../src/transaction.cpp" line="89" />
             <source>Build %n package(s) from the AUR</source>
             <translation>
-                <numerusform>Ehita AUR-ist %n pakett</numerusform>
-                <numerusform>Ehita AUR-ist %n paketti</numerusform>
+                <numerusform>Ehita AUR-ist [Arch User Repository] %n pakett</numerusform>
+                <numerusform>Ehita AUR-ist [Arch User Repository] %n paketti</numerusform>
             </translation>
         </message>
         <message>
             <location filename="../src/transaction.cpp" line="90" />
             <source>Build %1 from the AUR</source>
-            <translation>Ehita %1 AUR-ist</translation>
+            <translation>Ehita %1 AUR-ist [Arch User Repository]</translation>
         </message>
         <message>
             <location filename="../src/transaction.cpp" line="97" />
@@ -2021,7 +2020,7 @@ Toiming ebaõnnestus (väljumiskood %1).
         <message>
             <location filename="../src/pkgscan.cpp" line="92" />
             <source>Editing sudo, polkit, PAM or the library preload list can give lasting, silent root access.</source>
-            <translation>sudo, polkiti, PAM-i või teekide eellaadimisloendi muutmine võib anda püsiva ja märkamatu root-juurdepääsu.</translation>
+            <translation>sudo, polkiti, PAM-i [Pluggable Authentication Modules] või teekide eellaadimisloendi muutmine võib anda püsiva ja märkamatu root-juurdepääsu.</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="95" />
@@ -2146,12 +2145,12 @@ Toiming ebaõnnestus (väljumiskood %1).
         <message>
             <location filename="../src/pkgscan.cpp" line="442" />
             <source>The PKGBUILD downloads something .SRCINFO does not list</source>
-            <translation>PKGBUILD laadib alla midagi, mida .SRCINFO ei loetle</translation>
+            <translation>PKGBUILD [paketi ehitusskript] laadib alla midagi, mida .SRCINFO [paketi metaandmete fail] ei loetle</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="443" />
             <source>The AUR shows the sources from .SRCINFO, but makepkg downloads what the PKGBUILD says.</source>
-            <translation>AUR kuvab lähtefailid .SRCINFO järgi, kuid makepkg laadib alla selle, mida PKGBUILD ütleb.</translation>
+            <translation>AUR [Arch User Repository] kuvab lähtefailid .SRCINFO [paketi metaandmete fail] järgi, kuid makepkg laadib alla selle, mida PKGBUILD [paketi ehitusskript] ütleb.</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="594" />
@@ -2166,7 +2165,7 @@ Toiming ebaõnnestus (väljumiskood %1).
         <message>
             <location filename="../src/pkgscan.cpp" line="600" />
             <source>Downloads from a bare IP address</source>
-            <translation>Laadib alla otse IP-aadressilt</translation>
+            <translation>Laadib alla otse IP-aadressilt [Internet Protocol]</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="601" />
@@ -2216,12 +2215,12 @@ Toiming ebaõnnestus (väljumiskood %1).
         <message>
             <location filename="../src/pkgscan.cpp" line="630" />
             <source>MD5 and SHA-1 can be forged. Current packages use SHA-256 or BLAKE2.</source>
-            <translation>MD5 ja SHA-1 saab võltsida. Tänapäevased paketid kasutavad SHA-256 või BLAKE2.</translation>
+            <translation>MD5 [Message Digest 5] ja SHA-1 [Secure Hash Algorithm 1] saab võltsida. Tänapäevased paketid kasutavad SHA-256 [Secure Hash Algorithm 256] või BLAKE2.</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="800" />
             <source>Runs a command as soon as the PKGBUILD is read</source>
-            <translation>Käivitab käsu kohe, kui PKGBUILD loetakse</translation>
+            <translation>Käivitab käsu kohe, kui PKGBUILD [paketi ehitusskript] loetakse</translation>
         </message>
         <message>
             <location filename="../src/pkgscan.cpp" line="801" />
