@@ -13,9 +13,9 @@ as a pull request without restructuring.
 
 | Component | Upstream | Estonian status | Target path upstream |
 |---|---|---|---|
-| [Package Installer](packageinstaller/) | [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) (`develop`) | Translated — 428/428 strings, awaiting review | `i18n/cachyos-pi_et.ts` |
+| [Package Installer](packageinstaller/) | [CachyOS/packageinstaller](https://github.com/CachyOS/packageinstaller) (`develop`) | Translated — 428/428 strings, upstream draft PR [CachyOS/packageinstaller#257](https://github.com/CachyOS/packageinstaller/pull/257) | `i18n/cachyos-pi_et.ts` |
 | [Wiki](wiki/) | [CachyOS/wiki](https://github.com/CachyOS/wiki) (`next`) | Planned | `src/content/docs/et/` |
-| CachyOS Welcome | [CachyOS/CachyOS-Welcome](https://github.com/CachyOS/CachyOS-Welcome) (`develop`) | Already exists upstream (`i18n/et/`) — review only | — |
+| CachyOS Welcome | [CachyOS/CachyOS-Welcome](https://github.com/CachyOS/CachyOS-Welcome) (`develop`) | Completed 102/102 strings, upstream PR [CachyOS/CachyOS-Welcome#319](https://github.com/CachyOS/CachyOS-Welcome/pull/319) ready for review | — |
 
 ## Layout
 
